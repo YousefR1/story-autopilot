@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T19:19:19+00:00",
+  "updated": "2026-11-28T22:05:52+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -27,7 +27,7 @@
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 27,
-      "views": 2229,
+      "views": 2231,
       "likes": 63,
       "comments": 10,
       "avg_views": 82.6,
@@ -481,7 +481,7 @@
       "title": "Why Every Task Takes Longer Than You Plan (Planning Fallacy)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-28T16:56:50+00:00",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "comments": 0
     },
@@ -688,7 +688,7 @@
       "title": "The Gorilla Experiment That Proved You Miss Obvious Things",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-05T17:19:53+00:00",
-      "views": 17,
+      "views": 18,
       "likes": 4,
       "comments": 2
     },
@@ -782,6 +782,19 @@
         },
         "psychology-1": {
           "views": 2229,
+          "subscribers": 10
+        }
+      }
+    },
+    {
+      "time": "2026-11-28T22:05:52+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3688,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2231,
           "subscribers": 10
         }
       }
