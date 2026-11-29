@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:26:51+00:00",
+  "updated": "2026-11-29T16:07:26+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -27,10 +27,10 @@
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 27,
-      "views": 2248,
+      "views": 2256,
       "likes": 63,
       "comments": 10,
-      "avg_views": 83.3,
+      "avg_views": 83.6,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -490,7 +490,7 @@
       "title": "Why Groups Go Further Than Anyone Planned (Group Polarization)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-27T17:17:09+00:00",
-      "views": 29,
+      "views": 37,
       "likes": 0,
       "comments": 0
     },
@@ -743,6 +743,19 @@
         },
         "psychology-1": {
           "views": 2248,
+          "subscribers": 10
+        }
+      }
+    },
+    {
+      "time": "2026-11-29T16:07:26+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3688,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2256,
           "subscribers": 10
         }
       }
