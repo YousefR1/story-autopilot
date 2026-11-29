@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:05:52+00:00",
+  "updated": "2026-11-29T01:40:14+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -27,10 +27,10 @@
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 27,
-      "views": 2231,
+      "views": 2237,
       "likes": 63,
       "comments": 10,
-      "avg_views": 82.6,
+      "avg_views": 82.9,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -481,7 +481,7 @@
       "title": "Why Every Task Takes Longer Than You Plan (Planning Fallacy)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-28T16:56:50+00:00",
-      "views": 7,
+      "views": 14,
       "likes": 0,
       "comments": 0
     },
@@ -508,7 +508,7 @@
       "title": "Your Most Vivid Memory Is Probably Wrong (Flashbulb Memory)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-25T17:12:49+00:00",
-      "views": 14,
+      "views": 13,
       "likes": 0,
       "comments": 0
     },
@@ -795,6 +795,19 @@
         },
         "psychology-1": {
           "views": 2231,
+          "subscribers": 10
+        }
+      }
+    },
+    {
+      "time": "2026-11-29T01:40:14+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3688,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2237,
           "subscribers": 10
         }
       }
