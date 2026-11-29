@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:40:14+00:00",
+  "updated": "2026-11-29T04:22:33+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -22,12 +22,12 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 10,
-        "views": 2214,
+        "views": 2235,
         "videos": 27
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 27,
-      "views": 2237,
+      "views": 2238,
       "likes": 63,
       "comments": 10,
       "avg_views": 82.9,
@@ -481,7 +481,7 @@
       "title": "Why Every Task Takes Longer Than You Plan (Planning Fallacy)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-28T16:56:50+00:00",
-      "views": 14,
+      "views": 15,
       "likes": 0,
       "comments": 0
     },
@@ -808,6 +808,19 @@
         },
         "psychology-1": {
           "views": 2237,
+          "subscribers": 10
+        }
+      }
+    },
+    {
+      "time": "2026-11-29T04:22:33+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3688,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2238,
           "subscribers": 10
         }
       }
