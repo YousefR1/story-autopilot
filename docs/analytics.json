@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T10:13:25+00:00",
+  "updated": "2026-11-29T13:26:51+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -27,10 +27,10 @@
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 27,
-      "views": 2244,
+      "views": 2248,
       "likes": 63,
       "comments": 10,
-      "avg_views": 83.1,
+      "avg_views": 83.3,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -481,7 +481,7 @@
       "title": "Why Every Task Takes Longer Than You Plan (Planning Fallacy)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-28T16:56:50+00:00",
-      "views": 19,
+      "views": 23,
       "likes": 0,
       "comments": 0
     },
@@ -730,6 +730,19 @@
         },
         "psychology-1": {
           "views": 2244,
+          "subscribers": 10
+        }
+      }
+    },
+    {
+      "time": "2026-11-29T13:26:51+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3688,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2248,
           "subscribers": 10
         }
       }
