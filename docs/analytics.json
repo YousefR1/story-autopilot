@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:07:26+00:00",
+  "updated": "2026-11-29T19:20:29+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -23,14 +23,14 @@
         "handle": "@mind_quirks1",
         "subscribers": 10,
         "views": 2235,
-        "videos": 27
+        "videos": 28
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 27,
-      "views": 2256,
+      "videos": 28,
+      "views": 2258,
       "likes": 63,
       "comments": 10,
-      "avg_views": 83.6,
+      "avg_views": 80.6,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -476,12 +476,21 @@
       "likes": 12,
       "comments": 4
     },
+    "i0_MYcsrHDE": {
+      "agent": "psychology-1",
+      "title": "The Summer Camp Experiment That Turned Kids Into Rivals",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-11-29T16:56:45+00:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
     "_wAEVQQ_neI": {
       "agent": "psychology-1",
       "title": "Why Every Task Takes Longer Than You Plan (Planning Fallacy)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-28T16:56:50+00:00",
-      "views": 23,
+      "views": 25,
       "likes": 0,
       "comments": 0
     },
@@ -756,6 +765,19 @@
         },
         "psychology-1": {
           "views": 2256,
+          "subscribers": 10
+        }
+      }
+    },
+    {
+      "time": "2026-11-29T19:20:29+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3688,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2258,
           "subscribers": 10
         }
       }
