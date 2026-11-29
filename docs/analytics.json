@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:20:29+00:00",
+  "updated": "2026-11-29T22:09:23+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -11,7 +11,7 @@
       },
       "channel_id": "UCOyHAcGzLJmt6RZJzMS-tAg",
       "videos": 49,
-      "views": 3688,
+      "views": 3689,
       "likes": 164,
       "comments": 15,
       "avg_views": 75.3,
@@ -22,7 +22,7 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 10,
-        "views": 2235,
+        "views": 2246,
         "videos": 28
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
@@ -58,7 +58,7 @@
       "title": "The Diner That Only Appears in Fog",
       "channel_id": "UCOyHAcGzLJmt6RZJzMS-tAg",
       "posted": "2026-11-24T19:39:13+00:00",
-      "views": 13,
+      "views": 14,
       "likes": 1,
       "comments": 0
     },
@@ -774,6 +774,19 @@
       "agents": {
         "stories-1": {
           "views": 3688,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2258,
+          "subscribers": 10
+        }
+      }
+    },
+    {
+      "time": "2026-11-29T22:09:23+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3689,
           "subscribers": 17
         },
         "psychology-1": {
