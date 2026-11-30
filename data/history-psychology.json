@@ -371,6 +371,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Same Six Words, Opposite Impression: The Order Effect",
+      "topic": "Asch's impression-formation experiment: the same list of traits, in a different order, creates a different first impression (primacy effect).",
+      "genre": "body language and first impressions",
+      "posted": {
+        "youtube": {
+          "id": "A3Vn-vLJd5U",
+          "url": "https://youtube.com/shorts/A3Vn-vLJd5U"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
