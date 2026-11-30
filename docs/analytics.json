@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T16:25:10+00:00",
+  "updated": "2026-11-30T19:30:00+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -22,15 +22,15 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 10,
-        "views": 2259,
-        "videos": 28
+        "views": 2265,
+        "videos": 29
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 28,
-      "views": 2266,
+      "videos": 29,
+      "views": 2274,
       "likes": 63,
       "comments": 10,
-      "avg_views": 80.9,
+      "avg_views": 78.4,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -476,6 +476,15 @@
       "likes": 12,
       "comments": 4
     },
+    "A3Vn-vLJd5U": {
+      "agent": "psychology-1",
+      "title": "Same Six Words, Opposite Impression: The Order Effect",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-11-30T17:13:30+00:00",
+      "views": 8,
+      "likes": 0,
+      "comments": 0
+    },
     "i0_MYcsrHDE": {
       "agent": "psychology-1",
       "title": "The Summer Camp Experiment That Turned Kids Into Rivals",
@@ -765,6 +774,19 @@
         },
         "psychology-1": {
           "views": 2266,
+          "subscribers": 10
+        }
+      }
+    },
+    {
+      "time": "2026-11-30T19:30:00+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3689,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2274,
           "subscribers": 10
         }
       }
