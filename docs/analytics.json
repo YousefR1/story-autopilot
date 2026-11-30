@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:42:36+00:00",
+  "updated": "2026-11-30T13:47:10+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -27,7 +27,7 @@
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 28,
-      "views": 2264,
+      "views": 2266,
       "likes": 63,
       "comments": 10,
       "avg_views": 80.9,
@@ -481,7 +481,7 @@
       "title": "The Summer Camp Experiment That Turned Kids Into Rivals",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-29T16:56:45+00:00",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0
     },
@@ -490,7 +490,7 @@
       "title": "Why Every Task Takes Longer Than You Plan (Planning Fallacy)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-28T16:56:50+00:00",
-      "views": 25,
+      "views": 26,
       "likes": 0,
       "comments": 0
     },
@@ -739,6 +739,19 @@
         },
         "psychology-1": {
           "views": 2264,
+          "subscribers": 10
+        }
+      }
+    },
+    {
+      "time": "2026-11-30T13:47:10+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3689,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2266,
           "subscribers": 10
         }
       }
