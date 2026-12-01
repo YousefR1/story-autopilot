@@ -384,6 +384,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-01",
+      "title": "A Rubber Hand Can Feel Like Yours (Here's Why)",
+      "topic": "The rubber hand illusion: when sight and touch match, the brain can start to treat a fake hand as part of your own body (Botvinick and Cohen).",
+      "genre": "why the brain falls for certain tricks and illusions",
+      "posted": {
+        "youtube": {
+          "id": "IvofVLIlEy8",
+          "url": "https://youtube.com/shorts/IvofVLIlEy8"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
