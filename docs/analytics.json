@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:26:23+00:00",
+  "updated": "2026-12-01T02:22:22+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -27,10 +27,10 @@
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 29,
-      "views": 2276,
+      "views": 2283,
       "likes": 63,
       "comments": 10,
-      "avg_views": 78.5,
+      "avg_views": 78.7,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -481,7 +481,7 @@
       "title": "Same Six Words, Opposite Impression: The Order Effect",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-30T17:13:30+00:00",
-      "views": 10,
+      "views": 13,
       "likes": 0,
       "comments": 0
     },
@@ -670,7 +670,7 @@
       "title": "You've Seen It 1,000 Times, But Can You Draw It?",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-09T17:15:36+00:00",
-      "views": 35,
+      "views": 39,
       "likes": 3,
       "comments": 0
     },
@@ -800,6 +800,19 @@
         },
         "psychology-1": {
           "views": 2276,
+          "subscribers": 10
+        }
+      }
+    },
+    {
+      "time": "2026-12-01T02:22:22+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3691,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2283,
           "subscribers": 10
         }
       }
