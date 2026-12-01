@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T08:54:21+00:00",
+  "updated": "2026-12-01T11:34:02+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -27,7 +27,7 @@
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 29,
-      "views": 2288,
+      "views": 2289,
       "likes": 63,
       "comments": 10,
       "avg_views": 78.9,
@@ -508,7 +508,7 @@
       "title": "Why Groups Go Further Than Anyone Planned (Group Polarization)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-27T17:17:09+00:00",
-      "views": 41,
+      "views": 42,
       "likes": 0,
       "comments": 0
     },
@@ -748,6 +748,19 @@
         },
         "psychology-1": {
           "views": 2288,
+          "subscribers": 10
+        }
+      }
+    },
+    {
+      "time": "2026-12-01T11:34:02+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3691,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2289,
           "subscribers": 10
         }
       }
