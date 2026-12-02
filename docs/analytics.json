@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T22:59:32+00:00",
+  "updated": "2026-12-02T02:42:15+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -21,16 +21,16 @@
       "channel": {
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
-        "subscribers": 10,
+        "subscribers": 11,
         "views": 2289,
         "videos": 30
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 30,
-      "views": 2333,
-      "likes": 66,
+      "views": 2350,
+      "likes": 67,
       "comments": 10,
-      "avg_views": 77.8,
+      "avg_views": 78.3,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -481,8 +481,8 @@
       "title": "A Rubber Hand Can Feel Like Yours (Here's Why)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-01T18:04:06+00:00",
-      "views": 36,
-      "likes": 3,
+      "views": 52,
+      "likes": 4,
       "comments": 0
     },
     "A3Vn-vLJd5U": {
@@ -490,7 +490,7 @@
       "title": "Same Six Words, Opposite Impression: The Order Effect",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-30T17:13:30+00:00",
-      "views": 21,
+      "views": 22,
       "likes": 0,
       "comments": 0
     },
@@ -823,6 +823,19 @@
         "psychology-1": {
           "views": 2333,
           "subscribers": 10
+        }
+      }
+    },
+    {
+      "time": "2026-12-02T02:42:15+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3691,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2350,
+          "subscribers": 11
         }
       }
     }
