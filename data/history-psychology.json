@@ -397,6 +397,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Why a 4-Second Silence Feels So Awkward",
+      "topic": "Research on conversation suggests that a pause of about four seconds can make people feel less connected, because we read broken conversational rhythm as a small sign of social distance.",
+      "genre": "the science of emotions like boredom, nostalgia or awkwardness",
+      "posted": {
+        "youtube": {
+          "id": "7zqpw9qMQUA",
+          "url": "https://youtube.com/shorts/7zqpw9qMQUA"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
