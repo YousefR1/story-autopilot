@@ -423,6 +423,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Why '90% Lean' Beats '10% Fat' (The Framing Effect)",
+      "topic": "The framing effect: the same facts feel different depending on whether they are worded positively or negatively, shown in classic ground beef research.",
+      "genre": "a hidden bias that shapes everyday decisions",
+      "posted": {
+        "youtube": {
+          "id": "SbfXea5jf8U",
+          "url": "https://youtube.com/shorts/SbfXea5jf8U"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
