@@ -410,6 +410,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Why Rereading Your Notes Feels Smart But Works Less",
+      "topic": "The testing effect: trying to recall information strengthens memory more than rereading it, even though rereading feels more effective.",
+      "genre": "a surprising quirk of how memory works",
+      "posted": {
+        "youtube": {
+          "id": "OdJVY-3UPaU",
+          "url": "https://youtube.com/shorts/OdJVY-3UPaU"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
