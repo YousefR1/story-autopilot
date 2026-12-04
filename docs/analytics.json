@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:03:18+00:00",
+  "updated": "2026-12-04T18:08:44+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -22,15 +22,15 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 11,
-        "views": 2462,
-        "videos": 31
+        "views": 2466,
+        "videos": 32
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 31,
-      "views": 2464,
+      "videos": 32,
+      "views": 2477,
       "likes": 69,
       "comments": 10,
-      "avg_views": 79.5,
+      "avg_views": 77.4,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -476,6 +476,15 @@
       "likes": 12,
       "comments": 4
     },
+    "OdJVY-3UPaU": {
+      "agent": "psychology-1",
+      "title": "Why Rereading Your Notes Feels Smart But Works Less",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-12-04T08:57:48+00:00",
+      "views": 12,
+      "likes": 0,
+      "comments": 0
+    },
     "7zqpw9qMQUA": {
       "agent": "psychology-1",
       "title": "Why a 4-Second Silence Feels So Awkward",
@@ -490,7 +499,7 @@
       "title": "A Rubber Hand Can Feel Like Yours (Here's Why)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-01T18:04:06+00:00",
-      "views": 112,
+      "views": 111,
       "likes": 4,
       "comments": 0
     },
@@ -526,7 +535,7 @@
       "title": "Why Groups Go Further Than Anyone Planned (Group Polarization)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-27T17:17:09+00:00",
-      "views": 48,
+      "views": 50,
       "likes": 0,
       "comments": 0
     },
@@ -766,6 +775,19 @@
         },
         "psychology-1": {
           "views": 2464,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-04T18:08:44+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3691,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2477,
           "subscribers": 11
         }
       }
