@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T18:08:44+00:00",
+  "updated": "2026-12-05T01:04:17+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -23,14 +23,14 @@
         "handle": "@mind_quirks1",
         "subscribers": 11,
         "views": 2466,
-        "videos": 32
+        "videos": 33
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 32,
-      "views": 2477,
+      "videos": 33,
+      "views": 2492,
       "likes": 69,
       "comments": 10,
-      "avg_views": 77.4,
+      "avg_views": 75.5,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -476,12 +476,21 @@
       "likes": 12,
       "comments": 4
     },
+    "SbfXea5jf8U": {
+      "agent": "psychology-1",
+      "title": "Why '90% Lean' Beats '10% Fat' (The Framing Effect)",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-12-04T23:15:19+00:00",
+      "views": 6,
+      "likes": 0,
+      "comments": 0
+    },
     "OdJVY-3UPaU": {
       "agent": "psychology-1",
       "title": "Why Rereading Your Notes Feels Smart But Works Less",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-04T08:57:48+00:00",
-      "views": 12,
+      "views": 20,
       "likes": 0,
       "comments": 0
     },
@@ -499,7 +508,7 @@
       "title": "A Rubber Hand Can Feel Like Yours (Here's Why)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-01T18:04:06+00:00",
-      "views": 111,
+      "views": 112,
       "likes": 4,
       "comments": 0
     },
@@ -788,6 +797,19 @@
         },
         "psychology-1": {
           "views": 2477,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-05T01:04:17+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3691,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2492,
           "subscribers": 11
         }
       }
