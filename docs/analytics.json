@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:04:17+00:00",
+  "updated": "2026-12-05T12:15:59+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -22,15 +22,15 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 11,
-        "views": 2466,
+        "views": 2485,
         "videos": 33
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 33,
-      "views": 2492,
+      "views": 2510,
       "likes": 69,
       "comments": 10,
-      "avg_views": 75.5,
+      "avg_views": 76.1,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -481,7 +481,7 @@
       "title": "Why '90% Lean' Beats '10% Fat' (The Framing Effect)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-04T23:15:19+00:00",
-      "views": 6,
+      "views": 23,
       "likes": 0,
       "comments": 0
     },
@@ -490,7 +490,7 @@
       "title": "Why Rereading Your Notes Feels Smart But Works Less",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-04T08:57:48+00:00",
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "comments": 0
     },
@@ -810,6 +810,19 @@
         },
         "psychology-1": {
           "views": 2492,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-05T12:15:59+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3691,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2510,
           "subscribers": 11
         }
       }
