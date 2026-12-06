@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:26:56+00:00",
+  "updated": "2026-12-06T12:13:31+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -22,15 +22,15 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 11,
-        "views": 2511,
+        "views": 2522,
         "videos": 34
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 34,
-      "views": 2522,
+      "views": 2536,
       "likes": 69,
       "comments": 10,
-      "avg_views": 74.2,
+      "avg_views": 74.6,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -481,7 +481,7 @@
       "title": "Why Whole Groups Stay Silent About Bad Ideas (Groupthink)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-05T22:43:30+00:00",
-      "views": 0,
+      "views": 15,
       "likes": 0,
       "comments": 0
     },
@@ -508,7 +508,7 @@
       "title": "Why a 4-Second Silence Feels So Awkward",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-02T18:10:12+00:00",
-      "views": 47,
+      "views": 46,
       "likes": 2,
       "comments": 0
     },
@@ -806,6 +806,19 @@
         },
         "psychology-1": {
           "views": 2522,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-06T12:13:31+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3691,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2536,
           "subscribers": 11
         }
       }
