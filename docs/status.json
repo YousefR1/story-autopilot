@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:30:11+00:00",
+  "updated": "2026-12-06T22:47:45+00:00",
   "agents": {
     "stories-1": {
       "id": "stories-1",
@@ -2678,12 +2678,64 @@
       "state": "idle",
       "consecutive_failures": 0,
       "totals": {
-        "videos": 35,
-        "youtube": 34,
+        "videos": 36,
+        "youtube": 35,
         "tiktok": 0,
         "failures": 0
       },
       "runs": [
+        {
+          "started": "2026-12-06T22:46:09+00:00",
+          "dry_run": false,
+          "steps": [
+            {
+              "step": "write script",
+              "seconds": 16.7
+            },
+            {
+              "step": "voiceover",
+              "seconds": 7.7
+            },
+            {
+              "step": "caption timing",
+              "seconds": 4.9
+            },
+            {
+              "step": "ai images",
+              "seconds": 19.0
+            },
+            {
+              "step": "render",
+              "seconds": 45.1
+            },
+            {
+              "step": "quality check",
+              "seconds": 0.2
+            },
+            {
+              "step": "upload youtube",
+              "seconds": 1.9
+            }
+          ],
+          "result": "posted",
+          "title": "Why Your Future Self Feels Like a Stranger (Present Bias)",
+          "genre": "the psychology of habits and procrastination",
+          "kind": "fact",
+          "topic": "Present bias: we favor comfort now over bigger rewards later, and research suggests we may think of our future self a bit like another person, which makes it easy to hand off hard tasks.",
+          "video": {
+            "duration": 46.1,
+            "size_mb": 8.0,
+            "mean_db": -22.3
+          },
+          "posted": {
+            "youtube": {
+              "id": "IU7LqlDpWt0",
+              "url": "https://youtube.com/shorts/IU7LqlDpWt0"
+            }
+          },
+          "finished": "2026-12-06T22:47:45+00:00",
+          "seconds": 95.8
+        },
         {
           "started": "2026-12-05T22:42:13+00:00",
           "dry_run": false,
@@ -4497,7 +4549,7 @@
         }
       ],
       "schedule": "1 a day at 17:11 Oslo (.github/workflows/psychology.yml)",
-      "last_run": "2026-12-05T22:43:30+00:00"
+      "last_run": "2026-12-06T22:47:45+00:00"
     }
   }
 }
