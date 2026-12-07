@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:43:38+00:00",
+  "updated": "2026-12-07T02:40:54+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -23,14 +23,14 @@
         "handle": "@mind_quirks1",
         "subscribers": 11,
         "views": 2537,
-        "videos": 34
+        "videos": 35
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 34,
-      "views": 2539,
-      "likes": 69,
+      "videos": 35,
+      "views": 2550,
+      "likes": 70,
       "comments": 10,
-      "avg_views": 74.7,
+      "avg_views": 72.9,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -476,12 +476,21 @@
       "likes": 12,
       "comments": 4
     },
+    "IU7LqlDpWt0": {
+      "agent": "psychology-1",
+      "title": "Why Your Future Self Feels Like a Stranger (Present Bias)",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-12-06T22:47:45+00:00",
+      "views": 9,
+      "likes": 1,
+      "comments": 0
+    },
     "oUDtTstV20s": {
       "agent": "psychology-1",
       "title": "Why Whole Groups Stay Silent About Bad Ideas (Groupthink)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-05T22:43:30+00:00",
-      "views": 17,
+      "views": 19,
       "likes": 0,
       "comments": 0
     },
@@ -793,6 +802,19 @@
         },
         "psychology-1": {
           "views": 2539,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-07T02:40:54+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3691,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2550,
           "subscribers": 11
         }
       }
