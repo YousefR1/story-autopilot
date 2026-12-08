@@ -462,6 +462,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-08",
+      "title": "The Experiment Where Ordinary People Kept Obeying (Milgram)",
+      "topic": "Milgram's obedience experiment: in the best-known version, about two-thirds of ordinary volunteers kept giving what they believed were shocks because an authority figure told them to.",
+      "genre": "a famous psychology experiment and what it revealed",
+      "posted": {
+        "youtube": {
+          "id": "IOIyWRbo7IA",
+          "url": "https://youtube.com/shorts/IOIyWRbo7IA"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
