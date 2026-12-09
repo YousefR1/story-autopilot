@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:46:59+00:00",
+  "updated": "2026-12-09T05:55:28+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -22,15 +22,15 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 11,
-        "views": 2587,
-        "videos": 36
+        "views": 2598,
+        "videos": 37
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 36,
-      "views": 2596,
+      "videos": 37,
+      "views": 2613,
       "likes": 70,
       "comments": 10,
-      "avg_views": 72.1,
+      "avg_views": 70.6,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -476,12 +476,21 @@
       "likes": 12,
       "comments": 4
     },
+    "2xGyCjDtCf0": {
+      "agent": "psychology-1",
+      "title": "One Smile Can Make You Seem Smarter (The Halo Effect)",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-12-09T01:51:56+00:00",
+      "views": 14,
+      "likes": 0,
+      "comments": 0
+    },
     "IOIyWRbo7IA": {
       "agent": "psychology-1",
       "title": "The Experiment Where Ordinary People Kept Obeying (Milgram)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-08T05:01:27+00:00",
-      "views": 29,
+      "views": 33,
       "likes": 0,
       "comments": 0
     },
@@ -499,7 +508,7 @@
       "title": "Why Whole Groups Stay Silent About Bad Ideas (Groupthink)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-05T22:43:30+00:00",
-      "views": 22,
+      "views": 21,
       "likes": 0,
       "comments": 0
     },
@@ -824,6 +833,19 @@
         },
         "psychology-1": {
           "views": 2596,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-09T05:55:28+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3691,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2613,
           "subscribers": 11
         }
       }
