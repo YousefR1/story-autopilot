@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T05:55:28+00:00",
+  "updated": "2026-12-09T21:22:30+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -22,15 +22,15 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 11,
-        "views": 2598,
+        "views": 2616,
         "videos": 37
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 37,
-      "views": 2613,
+      "views": 2619,
       "likes": 70,
       "comments": 10,
-      "avg_views": 70.6,
+      "avg_views": 70.8,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -481,7 +481,7 @@
       "title": "One Smile Can Make You Seem Smarter (The Halo Effect)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-09T01:51:56+00:00",
-      "views": 14,
+      "views": 17,
       "likes": 0,
       "comments": 0
     },
@@ -490,7 +490,7 @@
       "title": "The Experiment Where Ordinary People Kept Obeying (Milgram)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-08T05:01:27+00:00",
-      "views": 33,
+      "views": 34,
       "likes": 0,
       "comments": 0
     },
@@ -508,7 +508,7 @@
       "title": "Why Whole Groups Stay Silent About Bad Ideas (Groupthink)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-05T22:43:30+00:00",
-      "views": 21,
+      "views": 22,
       "likes": 0,
       "comments": 0
     },
@@ -607,7 +607,7 @@
       "title": "They'd Rather Shock Themselves Than Be Bored",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-24T17:12:41+00:00",
-      "views": 123,
+      "views": 124,
       "likes": 5,
       "comments": 0
     },
@@ -846,6 +846,19 @@
         },
         "psychology-1": {
           "views": 2613,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-09T21:22:30+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3691,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2619,
           "subscribers": 11
         }
       }
