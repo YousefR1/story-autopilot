@@ -475,6 +475,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-09",
+      "title": "One Smile Can Make You Seem Smarter (The Halo Effect)",
+      "topic": "The halo effect: one good first impression, like a warm smile, spills over into how we judge unrelated traits, first shown by Thorndike's 1920 officer ratings.",
+      "genre": "body language and first impressions",
+      "posted": {
+        "youtube": {
+          "id": "2xGyCjDtCf0",
+          "url": "https://youtube.com/shorts/2xGyCjDtCf0"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
