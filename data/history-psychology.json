@@ -488,6 +488,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Why You Can't Ignore the Word: The Stroop Effect",
+      "topic": "The Stroop effect: people are slower to name an ink color when the word spells a different color, because reading is automatic.",
+      "genre": "why the brain falls for certain tricks and illusions",
+      "posted": {
+        "youtube": {
+          "id": "aYyQUdcyv78",
+          "url": "https://youtube.com/shorts/aYyQUdcyv78"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
