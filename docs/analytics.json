@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:22:30+00:00",
+  "updated": "2026-12-10T09:49:52+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -22,15 +22,15 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 11,
-        "views": 2616,
-        "videos": 37
+        "views": 2619,
+        "videos": 38
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 37,
-      "views": 2619,
-      "likes": 70,
+      "videos": 38,
+      "views": 2625,
+      "likes": 71,
       "comments": 10,
-      "avg_views": 70.8,
+      "avg_views": 69.1,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -476,12 +476,21 @@
       "likes": 12,
       "comments": 4
     },
+    "aYyQUdcyv78": {
+      "agent": "psychology-1",
+      "title": "Why You Can't Ignore the Word: The Stroop Effect",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-12-10T06:16:18+00:00",
+      "views": 4,
+      "likes": 1,
+      "comments": 0
+    },
     "2xGyCjDtCf0": {
       "agent": "psychology-1",
       "title": "One Smile Can Make You Seem Smarter (The Halo Effect)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-09T01:51:56+00:00",
-      "views": 17,
+      "views": 18,
       "likes": 0,
       "comments": 0
     },
@@ -688,7 +697,7 @@
       "title": "Your Eyes Can Change What You Hear (McGurk Effect)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-15T16:49:06+00:00",
-      "views": 33,
+      "views": 34,
       "likes": 1,
       "comments": 0
     },
@@ -859,6 +868,19 @@
         },
         "psychology-1": {
           "views": 2619,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-10T09:49:52+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3691,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2625,
           "subscribers": 11
         }
       }
