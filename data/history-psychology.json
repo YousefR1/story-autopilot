@@ -501,6 +501,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Why You Cringe at Strangers' Awkward Moments",
+      "topic": "Vicarious embarrassment: people often cringe at someone else's awkward moment, even when that person feels fine, because the brain simulates their situation using empathy-related processes.",
+      "genre": "the science of emotions like boredom, nostalgia or awkwardness",
+      "posted": {
+        "youtube": {
+          "id": "g9cneqhIcxw",
+          "url": "https://youtube.com/shorts/g9cneqhIcxw"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
