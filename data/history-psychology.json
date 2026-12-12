@@ -514,6 +514,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-12",
+      "title": "You 'Remember' a Word That Was Never There",
+      "topic": "The false memory word-list effect: after studying words related to 'sleep' (bed, rest, dream), people often 'remember' that 'sleep' was on the list even though it never was.",
+      "genre": "a surprising quirk of how memory works",
+      "posted": {
+        "youtube": {
+          "id": "rmL-SnrjVPI",
+          "url": "https://youtube.com/shorts/rmL-SnrjVPI"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
