@@ -527,6 +527,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Why Your Own Stuff Feels Worth More (Endowment Effect)",
+      "topic": "The endowment effect: people value things more once they own them, shown in the classic coffee mug experiments by Kahneman, Knetsch and Thaler.",
+      "genre": "a hidden bias that shapes everyday decisions",
+      "posted": {
+        "youtube": {
+          "id": "tmibqUZsjtk",
+          "url": "https://youtube.com/shorts/tmibqUZsjtk"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
