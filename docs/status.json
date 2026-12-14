@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:53:28+00:00",
+  "updated": "2026-12-14T06:25:55+00:00",
   "agents": {
     "stories-1": {
       "id": "stories-1",
@@ -2678,12 +2678,64 @@
       "state": "idle",
       "consecutive_failures": 0,
       "totals": {
-        "videos": 42,
-        "youtube": 41,
+        "videos": 43,
+        "youtube": 42,
         "tiktok": 0,
         "failures": 0
       },
       "runs": [
+        {
+          "started": "2026-12-14T06:24:17+00:00",
+          "dry_run": false,
+          "steps": [
+            {
+              "step": "write script",
+              "seconds": 19.8
+            },
+            {
+              "step": "voiceover",
+              "seconds": 7.6
+            },
+            {
+              "step": "caption timing",
+              "seconds": 5.9
+            },
+            {
+              "step": "ai images",
+              "seconds": 23.7
+            },
+            {
+              "step": "render",
+              "seconds": 39.0
+            },
+            {
+              "step": "quality check",
+              "seconds": 0.2
+            },
+            {
+              "step": "upload youtube",
+              "seconds": 1.5
+            }
+          ],
+          "result": "posted",
+          "title": "Why You Perform Better (or Choke) When People Watch",
+          "genre": "why people behave strangely in groups",
+          "kind": "fact",
+          "topic": "Social facilitation: having an audience tends to boost performance on easy, well-practiced tasks but hurt performance on new or difficult ones (Triplett's cyclists, Zajonc's arousal idea).",
+          "video": {
+            "duration": 52.9,
+            "size_mb": 9.7,
+            "mean_db": -22.9
+          },
+          "posted": {
+            "youtube": {
+              "id": "Tp22maEDxaM",
+              "url": "https://youtube.com/shorts/Tp22maEDxaM"
+            }
+          },
+          "finished": "2026-12-14T06:25:55+00:00",
+          "seconds": 98.1
+        },
         {
           "started": "2026-12-13T06:24:19+00:00",
           "dry_run": false,
@@ -4861,7 +4913,7 @@
         }
       ],
       "schedule": "1 a day at 17:11 Oslo (.github/workflows/psychology.yml)",
-      "last_run": "2026-12-13T06:25:56+00:00"
+      "last_run": "2026-12-14T06:25:55+00:00"
     }
   }
 }
