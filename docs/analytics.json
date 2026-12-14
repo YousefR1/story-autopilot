@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:56:52+00:00",
+  "updated": "2026-12-14T14:31:40+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -22,15 +22,15 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 11,
-        "views": 2740,
-        "videos": 41
+        "views": 2756,
+        "videos": 42
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 41,
-      "views": 2755,
+      "videos": 42,
+      "views": 2771,
       "likes": 73,
       "comments": 10,
-      "avg_views": 67.2,
+      "avg_views": 66.0,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -476,12 +476,21 @@
       "likes": 12,
       "comments": 4
     },
+    "Tp22maEDxaM": {
+      "agent": "psychology-1",
+      "title": "Why You Perform Better (or Choke) When People Watch",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-12-14T06:25:55+00:00",
+      "views": 8,
+      "likes": 0,
+      "comments": 0
+    },
     "tmibqUZsjtk": {
       "agent": "psychology-1",
       "title": "Why Your Own Stuff Feels Worth More (Endowment Effect)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-13T06:25:56+00:00",
-      "views": 39,
+      "views": 42,
       "likes": 1,
       "comments": 0
     },
@@ -490,7 +499,7 @@
       "title": "You 'Remember' a Word That Was Never There",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-12T08:13:42+00:00",
-      "views": 56,
+      "views": 57,
       "likes": 1,
       "comments": 0
     },
@@ -616,7 +625,7 @@
       "title": "Why Groups Go Further Than Anyone Planned (Group Polarization)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-27T17:17:09+00:00",
-      "views": 57,
+      "views": 60,
       "likes": 0,
       "comments": 0
     },
@@ -670,7 +679,7 @@
       "title": "The Bobo Doll Experiment: Kids Copy What They Watch",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-21T16:54:18+00:00",
-      "views": 23,
+      "views": 24,
       "likes": 0,
       "comments": 0
     },
@@ -856,6 +865,19 @@
         },
         "psychology-1": {
           "views": 2755,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-14T14:31:40+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3692,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2771,
           "subscribers": 11
         }
       }
