@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:48:30+00:00",
+  "updated": "2026-12-18T00:47:28+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -23,14 +23,14 @@
         "handle": "@mind_quirks1",
         "subscribers": 11,
         "views": 2832,
-        "videos": 45
+        "videos": 46
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 45,
-      "views": 2832,
+      "videos": 46,
+      "views": 2837,
       "likes": 74,
       "comments": 10,
-      "avg_views": 62.9,
+      "avg_views": 61.7,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -476,6 +476,15 @@
       "likes": 12,
       "comments": 4
     },
+    "VEitD1yIsek": {
+      "agent": "psychology-1",
+      "title": "Moses Took How Many Animals? The Trick Your Brain Misses",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-12-17T20:42:10+00:00",
+      "views": 3,
+      "likes": 0,
+      "comments": 0
+    },
     "1_-swEMAndY": {
       "agent": "psychology-1",
       "title": "12 Dots of Light and Your Brain Sees a Person",
@@ -652,7 +661,7 @@
       "title": "Why Groups Go Further Than Anyone Planned (Group Polarization)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-27T17:17:09+00:00",
-      "views": 64,
+      "views": 66,
       "likes": 0,
       "comments": 0
     },
@@ -892,6 +901,19 @@
         },
         "psychology-1": {
           "views": 2832,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-18T00:47:28+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3692,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2837,
           "subscribers": 11
         }
       }
