@@ -605,6 +605,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Why Spilling Coffee Can Make You More Likable",
+      "topic": "The pratfall effect: a small blunder, like spilling coffee, can make a capable person seem more likable, but not an average one (Elliot Aronson's 1966 study).",
+      "genre": "the science of emotions like boredom, nostalgia or awkwardness",
+      "posted": {
+        "youtube": {
+          "id": "qJ7oXyvjjHI",
+          "url": "https://youtube.com/shorts/qJ7oXyvjjHI"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
