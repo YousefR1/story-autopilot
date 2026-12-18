@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:45:27+00:00",
+  "updated": "2026-12-18T22:11:28+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -23,14 +23,14 @@
         "handle": "@mind_quirks1",
         "subscribers": 11,
         "views": 2838,
-        "videos": 46
+        "videos": 47
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 46,
-      "views": 2837,
+      "videos": 47,
+      "views": 2840,
       "likes": 74,
       "comments": 10,
-      "avg_views": 61.7,
+      "avg_views": 60.4,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -476,6 +476,15 @@
       "likes": 12,
       "comments": 4
     },
+    "qJ7oXyvjjHI": {
+      "agent": "psychology-1",
+      "title": "Why Spilling Coffee Can Make You More Likable",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-12-18T20:31:27+00:00",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
     "VEitD1yIsek": {
       "agent": "psychology-1",
       "title": "Moses Took How Many Animals? The Trick Your Brain Misses",
@@ -661,7 +670,7 @@
       "title": "Why Groups Go Further Than Anyone Planned (Group Polarization)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-27T17:17:09+00:00",
-      "views": 66,
+      "views": 68,
       "likes": 0,
       "comments": 0
     },
@@ -901,6 +910,19 @@
         },
         "psychology-1": {
           "views": 2837,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-18T22:11:28+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3692,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2840,
           "subscribers": 11
         }
       }
