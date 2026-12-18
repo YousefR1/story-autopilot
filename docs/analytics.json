@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:47:28+00:00",
+  "updated": "2026-12-18T09:51:12+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -27,7 +27,7 @@
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 46,
-      "views": 2837,
+      "views": 2838,
       "likes": 74,
       "comments": 10,
       "avg_views": 61.7,
@@ -589,7 +589,7 @@
       "title": "Why Whole Groups Stay Silent About Bad Ideas (Groupthink)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-05T22:43:30+00:00",
-      "views": 23,
+      "views": 24,
       "likes": 0,
       "comments": 0
     },
@@ -914,6 +914,19 @@
         },
         "psychology-1": {
           "views": 2837,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-18T09:51:12+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3692,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2838,
           "subscribers": 11
         }
       }
