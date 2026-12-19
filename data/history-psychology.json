@@ -618,6 +618,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Why You Forget the Middle of Every List (Serial Position Effect)",
+      "topic": "The serial position effect: people tend to remember the first and last items in a list better than the middle ones.",
+      "genre": "a surprising quirk of how memory works",
+      "posted": {
+        "youtube": {
+          "id": "4oX1sq-5rOc",
+          "url": "https://youtube.com/shorts/4oX1sq-5rOc"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
