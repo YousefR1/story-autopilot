@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:11:28+00:00",
+  "updated": "2026-12-19T05:28:26+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -22,12 +22,12 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 11,
-        "views": 2838,
+        "views": 2839,
         "videos": 47
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 47,
-      "views": 2840,
+      "views": 2841,
       "likes": 74,
       "comments": 10,
       "avg_views": 60.4,
@@ -553,7 +553,7 @@
       "title": "Why You Cringe at Strangers' Awkward Moments",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-11T08:04:21+00:00",
-      "views": 23,
+      "views": 24,
       "likes": 0,
       "comments": 0
     },
@@ -923,6 +923,19 @@
         },
         "psychology-1": {
           "views": 2840,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-19T05:28:26+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3692,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2841,
           "subscribers": 11
         }
       }
