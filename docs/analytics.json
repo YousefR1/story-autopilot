@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:10:10+00:00",
+  "updated": "2026-12-19T23:55:32+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -22,15 +22,15 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 11,
-        "views": 2839,
-        "videos": 47
+        "views": 2842,
+        "videos": 48
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 47,
-      "views": 2844,
+      "videos": 48,
+      "views": 2847,
       "likes": 74,
       "comments": 10,
-      "avg_views": 60.5,
+      "avg_views": 59.3,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -476,6 +476,15 @@
       "likes": 12,
       "comments": 4
     },
+    "4oX1sq-5rOc": {
+      "agent": "psychology-1",
+      "title": "Why You Forget the Middle of Every List (Serial Position Effect)",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-12-19T19:50:05+00:00",
+      "views": 1,
+      "likes": 0,
+      "comments": 0
+    },
     "qJ7oXyvjjHI": {
       "agent": "psychology-1",
       "title": "Why Spilling Coffee Can Make You More Likable",
@@ -499,7 +508,7 @@
       "title": "12 Dots of Light and Your Brain Sees a Person",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-16T23:02:46+00:00",
-      "views": 14,
+      "views": 16,
       "likes": 0,
       "comments": 0
     },
@@ -910,6 +919,19 @@
         },
         "psychology-1": {
           "views": 2844,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-19T23:55:32+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3692,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2847,
           "subscribers": 11
         }
       }
