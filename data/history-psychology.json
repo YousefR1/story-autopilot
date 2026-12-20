@@ -631,6 +631,19 @@
         }
       },
       "dry_run": false
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Words With K: The Quiz Your Brain Gets Wrong",
+      "topic": "The availability heuristic: we judge how common something is by how easily examples come to mind, shown by Tversky and Kahneman's letter K question",
+      "genre": "a hidden bias that shapes everyday decisions",
+      "posted": {
+        "youtube": {
+          "id": "6WjZbUKWtqM",
+          "url": "https://youtube.com/shorts/6WjZbUKWtqM"
+        }
+      },
+      "dry_run": false
     }
   ],
   "used_footage": []
