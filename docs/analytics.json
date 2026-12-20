@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:55:32+00:00",
+  "updated": "2026-12-20T05:18:31+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -22,12 +22,12 @@
         "title": "Mind_Quirks",
         "handle": "@mind_quirks1",
         "subscribers": 11,
-        "views": 2842,
+        "views": 2847,
         "videos": 48
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 48,
-      "views": 2847,
+      "views": 2848,
       "likes": 74,
       "comments": 10,
       "avg_views": 59.3,
@@ -535,7 +535,7 @@
       "title": "Why You Perform Better (or Choke) When People Watch",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-14T06:25:55+00:00",
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "comments": 0
     },
@@ -932,6 +932,19 @@
         },
         "psychology-1": {
           "views": 2847,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-20T05:18:31+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3692,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2848,
           "subscribers": 11
         }
       }
