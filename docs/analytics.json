@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T19:24:35+00:00",
+  "updated": "2026-12-21T00:30:37+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -23,14 +23,14 @@
         "handle": "@mind_quirks1",
         "subscribers": 11,
         "views": 2848,
-        "videos": 48
+        "videos": 49
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 48,
+      "videos": 49,
       "views": 2849,
       "likes": 74,
       "comments": 10,
-      "avg_views": 59.4,
+      "avg_views": 58.1,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -476,6 +476,15 @@
       "likes": 12,
       "comments": 4
     },
+    "6WjZbUKWtqM": {
+      "agent": "psychology-1",
+      "title": "Words With K: The Quiz Your Brain Gets Wrong",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-12-20T20:01:39+00:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
     "4oX1sq-5rOc": {
       "agent": "psychology-1",
       "title": "Why You Forget the Middle of Every List (Serial Position Effect)",
@@ -912,6 +921,19 @@
   "history": [
     {
       "time": "2026-12-20T19:24:35+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3692,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2849,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-21T00:30:37+00:00",
       "agents": {
         "stories-1": {
           "views": 3692,
