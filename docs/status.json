@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T22:44:18+00:00",
+  "updated": "2026-12-21T23:01:18+00:00",
   "agents": {
     "stories-1": {
       "id": "stories-1",
@@ -2678,12 +2678,64 @@
       "state": "idle",
       "consecutive_failures": 0,
       "totals": {
-        "videos": 50,
-        "youtube": 49,
+        "videos": 51,
+        "youtube": 50,
         "tiktok": 0,
         "failures": 0
       },
       "runs": [
+        {
+          "started": "2026-12-21T22:59:45+00:00",
+          "dry_run": false,
+          "steps": [
+            {
+              "step": "write script",
+              "seconds": 18.1
+            },
+            {
+              "step": "voiceover",
+              "seconds": 7.5
+            },
+            {
+              "step": "caption timing",
+              "seconds": 4.7
+            },
+            {
+              "step": "ai images",
+              "seconds": 23.0
+            },
+            {
+              "step": "render",
+              "seconds": 36.7
+            },
+            {
+              "step": "quality check",
+              "seconds": 0.2
+            },
+            {
+              "step": "upload youtube",
+              "seconds": 2.8
+            }
+          ],
+          "result": "posted",
+          "title": "Why Anonymous Crowds Break Rules (The Halloween Candy Study)",
+          "genre": "why people behave strangely in groups",
+          "kind": "fact",
+          "topic": "Deindividuation: feeling anonymous in a group lowers personal responsibility, shown in the classic Halloween trick-or-treater study",
+          "video": {
+            "duration": 49.3,
+            "size_mb": 10.3,
+            "mean_db": -22.2
+          },
+          "posted": {
+            "youtube": {
+              "id": "a86JBtr1aJU",
+              "url": "https://youtube.com/shorts/a86JBtr1aJU"
+            }
+          },
+          "finished": "2026-12-21T23:01:18+00:00",
+          "seconds": 93.5
+        },
         {
           "started": "2026-12-20T20:00:17+00:00",
           "dry_run": false,
@@ -5277,7 +5329,7 @@
         }
       ],
       "schedule": "1 a day at 17:11 Oslo (.github/workflows/psychology.yml)",
-      "last_run": "2026-12-20T20:01:39+00:00"
+      "last_run": "2026-12-21T23:01:18+00:00"
     }
   }
 }
