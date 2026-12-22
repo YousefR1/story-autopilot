@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:10:03+00:00",
+  "updated": "2026-12-22T02:44:35+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -26,11 +26,11 @@
         "videos": 49
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
-      "videos": 49,
+      "videos": 50,
       "views": 2851,
       "likes": 74,
       "comments": 10,
-      "avg_views": 58.2,
+      "avg_views": 57.0,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -475,6 +475,15 @@
       "views": 171,
       "likes": 12,
       "comments": 4
+    },
+    "a86JBtr1aJU": {
+      "agent": "psychology-1",
+      "title": "Why Anonymous Crowds Break Rules (The Halloween Candy Study)",
+      "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
+      "posted": "2026-12-21T23:01:18+00:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
     },
     "6WjZbUKWtqM": {
       "agent": "psychology-1",
@@ -921,6 +930,19 @@
   "history": [
     {
       "time": "2026-12-21T21:10:03+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3692,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2851,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-22T02:44:35+00:00",
       "agents": {
         "stories-1": {
           "views": 3692,
