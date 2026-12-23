@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:27:57+00:00",
+  "updated": "2026-12-23T01:29:23+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -27,7 +27,7 @@
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 50,
-      "views": 2851,
+      "views": 2852,
       "likes": 74,
       "comments": 10,
       "avg_views": 57.0,
@@ -481,7 +481,7 @@
       "title": "Why Anonymous Crowds Break Rules (The Halloween Candy Study)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-21T23:01:18+00:00",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "comments": 0
     },
@@ -937,6 +937,19 @@
         },
         "psychology-1": {
           "views": 2851,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-23T01:29:23+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3692,
+          "subscribers": 17
+        },
+        "psychology-1": {
+          "views": 2852,
           "subscribers": 11
         }
       }
