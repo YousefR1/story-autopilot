@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:07:31+00:00",
+  "updated": "2026-12-23T21:18:50+00:00",
   "agents": {
     "stories-1": {
       "id": "stories-1",
@@ -2676,14 +2676,23 @@
         "youtube"
       ],
       "state": "idle",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "totals": {
         "videos": 51,
         "youtube": 50,
         "tiktok": 0,
-        "failures": 1
+        "failures": 2
       },
       "runs": [
+        {
+          "started": "2026-12-23T21:18:50+00:00",
+          "dry_run": false,
+          "steps": [],
+          "result": "failed",
+          "error": "401 invalid x-api-key (request_id: req_011CiKMYF5NXDH56nJfDSm7V, path: /v1/messages, type: authentication_error)",
+          "finished": "2026-12-23T21:18:50+00:00",
+          "seconds": 0.2
+        },
         {
           "started": "2026-12-22T21:26:07+00:00",
           "dry_run": false,
@@ -5338,7 +5347,7 @@
         }
       ],
       "schedule": "1 a day at 17:11 Oslo (.github/workflows/psychology.yml)",
-      "last_run": "2026-12-22T21:26:07+00:00"
+      "last_run": "2026-12-23T21:18:50+00:00"
     }
   }
 }
