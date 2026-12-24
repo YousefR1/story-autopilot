@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:08:45+00:00",
+  "updated": "2026-12-24T01:35:07+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -11,10 +11,10 @@
       },
       "channel_id": "UCOyHAcGzLJmt6RZJzMS-tAg",
       "videos": 49,
-      "views": 3692,
+      "views": 3693,
       "likes": 165,
       "comments": 15,
-      "avg_views": 75.3,
+      "avg_views": 75.4,
       "top": "The Library Slot That Clicked Open Every Midnight"
     },
     "psychology-1": {
@@ -355,7 +355,7 @@
       "title": "133 Days Alone on a Raft: The Poon Lim Survival Story",
       "channel_id": "UCOyHAcGzLJmt6RZJzMS-tAg",
       "posted": "2026-11-08T12:17:27+00:00",
-      "views": 637,
+      "views": 638,
       "likes": 15,
       "comments": 0
     },
@@ -933,6 +933,19 @@
       "agents": {
         "stories-1": {
           "views": 3692,
+          "subscribers": 18
+        },
+        "psychology-1": {
+          "views": 2854,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-24T01:35:07+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3693,
           "subscribers": 18
         },
         "psychology-1": {
