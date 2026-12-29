@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:24:31+00:00",
+  "updated": "2026-12-29T23:47:05+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -27,7 +27,7 @@
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 50,
-      "views": 2856,
+      "views": 2857,
       "likes": 74,
       "comments": 10,
       "avg_views": 57.1,
@@ -679,7 +679,7 @@
       "title": "The Summer Camp Experiment That Turned Kids Into Rivals",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-29T16:56:45+00:00",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "comments": 0
     },
@@ -937,6 +937,19 @@
         },
         "psychology-1": {
           "views": 2856,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-29T23:47:05+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3693,
+          "subscribers": 18
+        },
+        "psychology-1": {
+          "views": 2857,
           "subscribers": 11
         }
       }
