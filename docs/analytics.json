@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:21:49+00:00",
+  "updated": "2026-12-31T23:44:08+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -27,10 +27,10 @@
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 50,
-      "views": 2857,
+      "views": 2863,
       "likes": 74,
       "comments": 10,
-      "avg_views": 57.1,
+      "avg_views": 57.3,
       "top": "You Judge People Before They Speak. Here's Why"
     }
   },
@@ -526,7 +526,7 @@
       "title": "12 Dots of Light and Your Brain Sees a Person",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-16T23:02:46+00:00",
-      "views": 16,
+      "views": 18,
       "likes": 0,
       "comments": 0
     },
@@ -697,7 +697,7 @@
       "title": "Why Groups Go Further Than Anyone Planned (Group Polarization)",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-27T17:17:09+00:00",
-      "views": 72,
+      "views": 74,
       "likes": 0,
       "comments": 0
     },
@@ -751,7 +751,7 @@
       "title": "The Bobo Doll Experiment: Kids Copy What They Watch",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-11-21T16:54:18+00:00",
-      "views": 25,
+      "views": 27,
       "likes": 0,
       "comments": 0
     },
@@ -937,6 +937,19 @@
         },
         "psychology-1": {
           "views": 2857,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2026-12-31T23:44:08+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3693,
+          "subscribers": 18
+        },
+        "psychology-1": {
+          "views": 2863,
           "subscribers": 11
         }
       }
