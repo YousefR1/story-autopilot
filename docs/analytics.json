@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:36:22+00:00",
+  "updated": "2027-01-01T23:52:06+00:00",
   "agents": {
     "stories-1": {
       "channel": {
@@ -27,7 +27,7 @@
       },
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "videos": 50,
-      "views": 2863,
+      "views": 2865,
       "likes": 74,
       "comments": 10,
       "avg_views": 57.3,
@@ -526,7 +526,7 @@
       "title": "12 Dots of Light and Your Brain Sees a Person",
       "channel_id": "UCwE7sZcuUTzCmTI20pbWHqw",
       "posted": "2026-12-16T23:02:46+00:00",
-      "views": 18,
+      "views": 20,
       "likes": 0,
       "comments": 0
     },
@@ -937,6 +937,19 @@
         },
         "psychology-1": {
           "views": 2863,
+          "subscribers": 11
+        }
+      }
+    },
+    {
+      "time": "2027-01-01T23:52:06+00:00",
+      "agents": {
+        "stories-1": {
+          "views": 3693,
+          "subscribers": 18
+        },
+        "psychology-1": {
+          "views": 2865,
           "subscribers": 11
         }
       }
